@@ -1,5 +1,3 @@
-// ebd bn'b: Lab 5 part 1's one-file server.js, for comparison only. Not part of the split project.
-// Lab 4's server.js, same sections. DATABASE, MODEL and the controllers changed.
 
 import "dotenv/config";
 import express from "express";
